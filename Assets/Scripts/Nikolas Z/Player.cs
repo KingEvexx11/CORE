@@ -64,7 +64,7 @@ public class PlayerScript : MonoBehaviour
         anim.SetFloat("Speed", Mathf.Abs(_movement) / 10);
 
 
-        if (hit.collider != null)
+        if (hit.collider != null && IsGrounded() == true)
         {
 
             // Rotates the player on the Z-axis to match with the floor (Z = Z axis value of the floor)

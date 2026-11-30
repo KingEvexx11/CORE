@@ -327,7 +327,7 @@ MonoBehaviour:
   _accel: 800
   _jumpHeight: 0
   _boxOffset: {x: 0, y: -0.28}
-  _boxSize: {x: 1.015, y: 0.035}
+  _boxSize: {x: 1.05, y: 0.06}
   _boxLayer:
     serializedVersion: 2
     m_Bits: 1032
@@ -525,9 +525,9 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 0.21699762, y: 0.10321534}
-      - {x: -0.0086250305, y: 0.16336823}
-      - {x: -0.21985245, y: 0.10509598}
+    - - {x: 0.3063612, y: 0.071380734}
+      - {x: -0.0086250305, y: 0.09577495}
+      - {x: -0.30162144, y: 0.07317698}
       - {x: -0.5, y: -0.28866667}
       - {x: 0.4971428, y: -0.28612506}
   m_UseDelaunayMesh: 1

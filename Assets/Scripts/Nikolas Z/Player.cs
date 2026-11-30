@@ -31,7 +31,7 @@ public class PlayerScript : MonoBehaviour
     [Tooltip("The Player's target Sprite to be used for aligning with the ground")]
     [SerializeField] private Transform spriteTransform;
 
-
+    
 
 
     private Rigidbody2D _rb;
@@ -54,17 +54,17 @@ public class PlayerScript : MonoBehaviour
     // Update is called once per frame
     private void Update()
     {
+
         RaycastHit2D hit = Physics2D.BoxCast(transform.position + (Vector3)_boxOffset, _boxSize, 0, Vector2.zero, 0, _boxLayer);
 
 
-        
 
         _rb.AddForceX(_movement * _accel * Time.deltaTime);
         _rb.linearVelocityX = Mathf.Clamp(_rb.linearVelocityX, -_topSpeed, _topSpeed);
         anim.SetFloat("Speed", Mathf.Abs(_movement) / 10);
 
 
-        if (hit.collider != null && IsGrounded() == true)
+        if (IsGrounded() == true)
         {
 
             // Rotates the player on the Z-axis to match with the floor (Z = Z axis value of the floor)

@@ -17,13 +17,18 @@ public class PlayerScript : MonoBehaviour
     [SerializeField] private float _jumpHeight;
 
     [Header("Box raycast settings")]
+    [Tooltip("The raycast box offset from the player (Commonly placed at the bottom of the player)")]
     [SerializeField] private Vector2 _boxOffset;
+    [Tooltip("The size of the raycast box that can be tweaked to the player's size")]
     [SerializeField] private Vector2 _boxSize;
+    [Tooltip("The layer(s) that the player can walk on")]
     [SerializeField] private LayerMask _boxLayer;
 
-
+    [Header("Alignment Settings/References")]
+    [Tooltip("How fast the player rotates when transitioning to a slope")]
     [SerializeField] private float rotationSpeed;
 
+    [Tooltip("The Player's target Sprite to be used for aligning with the ground")]
     [SerializeField] private Transform spriteTransform;
 
 
@@ -31,6 +36,7 @@ public class PlayerScript : MonoBehaviour
 
     private Rigidbody2D _rb;
     private SpriteRenderer sprt;
+    private Animator anim;
 
     private float _movement;
 
@@ -39,6 +45,7 @@ public class PlayerScript : MonoBehaviour
     private void Awake()
     {
         _rb = GetComponent<Rigidbody2D>();
+        anim = GetComponent<Animator>();
         sprt = GetComponent<SpriteRenderer>();
     }
 
@@ -50,12 +57,17 @@ public class PlayerScript : MonoBehaviour
         RaycastHit2D hit = Physics2D.BoxCast(transform.position + (Vector3)_boxOffset, _boxSize, 0, Vector2.zero, 0, _boxLayer);
 
 
+        
+
         _rb.AddForceX(_movement * _accel * Time.deltaTime);
         _rb.linearVelocityX = Mathf.Clamp(_rb.linearVelocityX, -_topSpeed, _topSpeed);
+        anim.SetFloat("Speed", Mathf.Abs(_movement) / 10);
 
 
-        if(hit.collider != null)
+        if (hit.collider != null && IsGrounded() == true)
         {
+
+            // Rotates the player on the Z-axis to match with the floor (Z = Z axis value of the floor)
             float targetAngle = Mathf.Atan2(hit.normal.y, hit.normal.x) * Mathf.Rad2Deg - 90f;
 
             Quaternion targetRotation = Quaternion.Euler(0f, 0f, targetAngle);
@@ -63,6 +75,7 @@ public class PlayerScript : MonoBehaviour
         }
         else
         {
+            // Reset back to original orientation if the floor is flat or while in the air (Z = 0)
             Quaternion flatRotation = Quaternion.Euler(0f, 0f, 0f);
             spriteTransform.rotation = Quaternion.Lerp(spriteTransform.rotation, flatRotation, rotationSpeed * Time.deltaTime);
         }
@@ -90,10 +103,26 @@ public class PlayerScript : MonoBehaviour
             return;
 
         _rb.linearVelocityY = _jumpHeight;
-
+        anim.SetTrigger("Jump");
 
 
     }
+
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        anim.SetBool("IsGrounded", true);
+    }
+
+
+    private void OnCollisionExit2D(Collision2D collision)
+    {
+        anim.SetBool("IsGrounded", false);
+    }
+
+
+
+
 
     private bool IsGrounded()
     {
@@ -101,6 +130,7 @@ public class PlayerScript : MonoBehaviour
 
         return hit;
     }
+
 
 
     private void OnDrawGizmos()

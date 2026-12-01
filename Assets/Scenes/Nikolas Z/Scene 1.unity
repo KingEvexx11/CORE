@@ -11813,6 +11813,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: -0.144
       objectReference: {fileID: 0}
+    - target: {fileID: 4275137067258188521, guid: ffd9cdfff909c1d42968f168a11f6002, type: 3}
+      propertyPath: m_AngularDamping
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 7390866122754840367, guid: ffd9cdfff909c1d42968f168a11f6002, type: 3}
       propertyPath: m_LocalPosition.x
       value: 5.94

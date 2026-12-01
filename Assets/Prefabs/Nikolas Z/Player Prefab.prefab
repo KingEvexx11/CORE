@@ -80,7 +80,7 @@ LineRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 10306, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: 3ffa0fe998f16144e9d3fc557c649513, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -157,7 +157,7 @@ LineRenderer:
     numCornerVertices: 0
     numCapVertices: 0
     alignment: 0
-    textureMode: 0
+    textureMode: 1
     textureScale: {x: 1, y: 0.25}
     shadowBias: 0.5
     generateLightingData: 0
@@ -323,11 +323,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c46f787053f4d594ca75e571587f5c3f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerScript
-  _topSpeed: 4.5
-  _accel: 800
+  _topSpeed: 4
+  _accel: 675
   _jumpHeight: 0
-  _boxOffset: {x: 0, y: -0.28}
-  _boxSize: {x: 1.05, y: 0.06}
+  _boxOffset: {x: 0, y: -0.285}
+  _boxSize: {x: 1.0012, y: 0.011}
   _boxLayer:
     serializedVersion: 2
     m_Bits: 1032

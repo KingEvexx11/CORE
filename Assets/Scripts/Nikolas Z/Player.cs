@@ -41,6 +41,10 @@ public class PlayerScript : MonoBehaviour
     private float _movement;
 
 
+    private float accelOnSlope;
+    private float ogAccel;
+
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     private void Awake()
     {
@@ -49,6 +53,15 @@ public class PlayerScript : MonoBehaviour
         sprt = GetComponent<SpriteRenderer>();
     }
 
+    private void Start()
+    {
+        accelOnSlope = _accel * 2;
+        ogAccel = _accel;
+    }
+
+
+
+
 
 
     // Update is called once per frame
@@ -56,8 +69,17 @@ public class PlayerScript : MonoBehaviour
     {
 
         RaycastHit2D hit = Physics2D.BoxCast(transform.position + (Vector3)_boxOffset, _boxSize, 0, Vector2.zero, 0, _boxLayer);
+        float worldZ = Mathf.DeltaAngle(0f, transform.eulerAngles.z);
+       
 
-
+        if(Mathf.Abs(worldZ) > 29f)
+        {
+            _accel = accelOnSlope;
+        }
+        else
+        {
+            _accel = ogAccel;
+        }
 
         _rb.AddForceX(_movement * _accel * Time.deltaTime);
         _rb.linearVelocityX = Mathf.Clamp(_rb.linearVelocityX, -_topSpeed, _topSpeed);
@@ -79,9 +101,15 @@ public class PlayerScript : MonoBehaviour
             Quaternion flatRotation = Quaternion.Euler(0f, 0f, 0f);
             spriteTransform.rotation = Quaternion.Lerp(spriteTransform.rotation, flatRotation, rotationSpeed * Time.deltaTime);
         }
-       
-        
 
+        if (IsGrounded())
+        {
+            anim.SetBool("IsGrounded", true);
+        }
+        else
+        {
+            anim.SetBool("IsGrounded", false);
+        }
 
     }
 
@@ -109,16 +137,24 @@ public class PlayerScript : MonoBehaviour
     }
 
 
-    private void OnCollisionEnter2D(Collision2D collision)
-    {
-        anim.SetBool("IsGrounded", true);
-    }
+    //private void OnCollisionEnter2D(Collision2D collision)
+    //{
+    //    anim.SetBool("IsGrounded", true);
+    //}
 
 
-    private void OnCollisionExit2D(Collision2D collision)
-    {
-        anim.SetBool("IsGrounded", false);
-    }
+    //private void OnCollisionStay2D(Collision2D collision)
+    //{
+    //    anim.SetBool("IsGrounded", true);
+    //}
+
+
+    //private void OnCollisionExit2D(Collision2D collision)
+    //{
+    //    anim.SetBool("IsGrounded", false);
+    //}
+
+
 
 
 
@@ -130,6 +166,7 @@ public class PlayerScript : MonoBehaviour
 
         return hit;
     }
+
 
 
 

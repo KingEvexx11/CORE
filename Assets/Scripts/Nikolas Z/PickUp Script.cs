@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -31,21 +32,19 @@ public class PickUpScript : MonoBehaviour
     [Header("Layer(s)")]
     [Tooltip("The specified layers that can be grabbed/interacted with")]
     public LayerMask targetLayer;
-
-    
-
     private Camera mainCamera;
-    private Rigidbody2D grabbedRb;
+   private Rigidbody2D grabbedRb;
     private Vector2 graboffset;
 
     private float originalLinearDamping;
     private float originalMass;
     private float originalGravityScale;
 
+    private LayerMask originalExlcudeLayers;
+
     private LineRenderer lineRenderer;
 
-    private float heldMass = 0.0001f;
-
+    private float heldMass = 0.5f;
 
 
 
@@ -63,6 +62,9 @@ public class PickUpScript : MonoBehaviour
         lineRenderer.positionCount = 2;
         lineRenderer.useWorldSpace = true;
         lineRenderer.enabled = false;
+
+
+
     }
 
 
@@ -106,9 +108,33 @@ public class PickUpScript : MonoBehaviour
     }
 
 
+    //Excludes a specified layer so that colliders do not affect the anchor object when grabbed (Mainly made for the player)
+    public void ExcludeLayer(string layerName)
+    {
+        int layerIndex = LayerMask.NameToLayer(layerName);
+        if (layerIndex == -1)
+            return;
+
+        originalExlcudeLayers = grabbedRb.excludeLayers;
+
+
+        grabbedRb.excludeLayers |= (1 << layerIndex); 
+    }
+
+    //Restores the excluded layer when the grabbed object is release so that the anchor object (Player) can interacted with the released object
+    public void RestoreLayers()
+    {
+        if (grabbedRb == null) return;
+        grabbedRb.excludeLayers = originalExlcudeLayers;
+    }
+
+
+
+
+
 
     // Checks to see if the object can be grabbed
-    // PreCondition: Object must have the same target layer
+    // PreCondition: Object must have the same target layer(s)
     private void tryGrabObject()
     {
         Vector2 MouseWorldPos = GetMouseWorldPosition();
@@ -134,6 +160,8 @@ public class PickUpScript : MonoBehaviour
 
             grabbedRb.linearDamping = heldLinearDamping;
 
+            //Does not change the mass on a specified layer
+            //Precondition: LayerMask.NameToLayer() != null
             if(grabbedRb.gameObject.layer != LayerMask.NameToLayer("Interactable Hinge"))
             {
                 grabbedRb.mass = heldMass;
@@ -141,6 +169,7 @@ public class PickUpScript : MonoBehaviour
             
             grabbedRb.gravityScale = 0f;
             grabbedRb.linearVelocity = Vector2.zero;
+            ExcludeLayer("Player");
         }
 
 
@@ -155,7 +184,7 @@ public class PickUpScript : MonoBehaviour
     }
 
 
-    // Allows for the player to move the object
+    // Allows for the player to move the object freely when grabbed
     private void MoveGrabbedObject()
     {
         Vector2 MouseWorldPos = GetMouseWorldPosition();
@@ -231,6 +260,7 @@ public class PickUpScript : MonoBehaviour
             grabbedRb.linearDamping = originalLinearDamping;
             grabbedRb.gravityScale = originalGravityScale;
             grabbedRb.mass = originalMass;
+            RestoreLayers();
             grabbedRb = null;
         }
 

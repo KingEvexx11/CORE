@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 3325be803f319fe44b466f2d686c25fb
+guid: 9b7ab6c7dd683b74b95ae9d15fca9f75
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5938476918480710976
-    second: Narrow Mushroom_0
+      213: -376720267482843567
+    second: LARGE Glowing Mushroom (1)_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -51,7 +51,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -126,13 +126,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Narrow Mushroom_0
+      name: LARGE Glowing Mushroom (1)_0
       rect:
         serializedVersion: 2
-        x: 8
-        y: 0
-        width: 21
-        height: 27
+        x: 1
+        y: 1
+        width: 134
+        height: 112
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -141,8 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 04d26e04b45b96250800000000000000
-      internalID: 5938476918480710976
+      spriteID: 156bef4a9ee95caf0800000000000000
+      internalID: -376720267482843567
       vertices: []
       indices: 
       edges: []
@@ -161,7 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Narrow Mushroom_0: 5938476918480710976
+      LARGE Glowing Mushroom (1)_0: -376720267482843567
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

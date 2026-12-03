@@ -42,6 +42,18 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Background
+    uniqueID: 3985811603
+    locked: 0
+  - name: Midground
+    uniqueID: 878743187
+    locked: 0
+  - name: Player Layer
+    uniqueID: 3241551645
+    locked: 0
+  - name: Foreground
+    uniqueID: 58832419
+    locked: 0
   m_RenderingLayers:
   - Default
   m_MigratedRenderPipelines: []

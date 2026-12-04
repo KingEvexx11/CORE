@@ -335,74 +335,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 3718991631174042269, guid: 79274433b39813d4fb094bce5c2f9815, type: 3}
   m_PrefabInstance: {fileID: 2080764979}
   m_PrefabAsset: {fileID: 0}
---- !u!61 &435221630
-BoxCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 435221622}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 6200000, guid: 508d8f9ff79286440969179785e1b948, type: 2}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: -0.09784585}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.28866667}
-    oldSize: {x: 1, y: 1}
-    newSize: {x: 1.1, y: 0.73333335}
-    adaptiveTilingThreshold: 0.5
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Size: {x: 0.62791765, y: 0.38164163}
-  m_EdgeRadius: 0
---- !u!95 &435221635 stripped
-Animator:
-  m_CorrespondingSourceObject: {fileID: 4683235147824461928, guid: 79274433b39813d4fb094bce5c2f9815, type: 3}
-  m_PrefabInstance: {fileID: 2080764979}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &435221638
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 435221622}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9e7fa6b65fb44994d8b1b9c74f7e1e35, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::RandomIdle2d
-  animator: {fileID: 435221635}
-  idleName: Idle
-  TriggerName: IdleAlt
-  minDelay: 1
-  maxDelay: 4.25
 --- !u!1 &563194279
 GameObject:
   m_ObjectHideFlags: 0
@@ -8365,14 +8297,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 262712510953614880, guid: 79274433b39813d4fb094bce5c2f9815, type: 3}
-      propertyPath: m_Size.x
-      value: 1.1
-      objectReference: {fileID: 0}
-    - target: {fileID: 262712510953614880, guid: 79274433b39813d4fb094bce5c2f9815, type: 3}
-      propertyPath: m_Size.y
-      value: 0.73333335
-      objectReference: {fileID: 0}
     - target: {fileID: 3718991631174042269, guid: 79274433b39813d4fb094bce5c2f9815, type: 3}
       propertyPath: m_Name
       value: Player Prefab
@@ -8381,36 +8305,10 @@ PrefabInstance:
       propertyPath: m_ActionEvents.Array.data[19].m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 1112409503}
-    - target: {fileID: 5531803031135789018, guid: 79274433b39813d4fb094bce5c2f9815, type: 3}
-      propertyPath: _boxOffset.y
-      value: -0.29
-      objectReference: {fileID: 0}
-    - target: {fileID: 6131544828561958230, guid: 79274433b39813d4fb094bce5c2f9815, type: 3}
-      propertyPath: layerToExcludeWhenGrabbed.m_Bits
-      value: 512
-      objectReference: {fileID: 0}
-    - target: {fileID: 7237541320284148711, guid: 79274433b39813d4fb094bce5c2f9815, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7237541320284148711, guid: 79274433b39813d4fb094bce5c2f9815, type: 3}
-      propertyPath: m_SpriteTilingProperty.newSize.x
-      value: 1.1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7237541320284148711, guid: 79274433b39813d4fb094bce5c2f9815, type: 3}
-      propertyPath: m_SpriteTilingProperty.newSize.y
-      value: 0.73333335
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 3718991631174042269, guid: 79274433b39813d4fb094bce5c2f9815, type: 3}
-      insertIndex: 3
-      addedObject: {fileID: 435221638}
-    - targetCorrespondingSourceObject: {fileID: 3718991631174042269, guid: 79274433b39813d4fb094bce5c2f9815, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 435221630}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 79274433b39813d4fb094bce5c2f9815, type: 3}
 --- !u!1001 &5031774886647758132
 PrefabInstance:

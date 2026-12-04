@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6320273476930612007}
   - component: {fileID: 8566806985440504216}
-  m_Layer: 7
+  m_Layer: 0
   m_Name: Large Wide Purple Mushroom
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -72,7 +72,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7956950213413828787}
   - component: {fileID: 5537945950746808594}
-  m_Layer: 7
+  m_Layer: 0
   m_Name: Sprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -164,7 +164,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4290327935187290903}
   - component: {fileID: 7594448759224462833}
-  m_Layer: 7
+  m_Layer: 0
   m_Name: Stalk
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -243,7 +243,7 @@ GameObject:
   - component: {fileID: 6953759528256840049}
   - component: {fileID: 5716517886883868993}
   - component: {fileID: 7691916064735248359}
-  m_Layer: 7
+  m_Layer: 0
   m_Name: Bounce
   m_TagString: Untagged
   m_Icon: {fileID: 0}

@@ -9,7 +9,11 @@ TagManager:
   - Default
   - TransparentFX
   - Ignore Raycast
+<<<<<<< HEAD
   - Ground
+=======
+  - Background
+>>>>>>> 3e2c2c93fe6723de341eb13fe4cfe44af85cfd2b
   - Water
   - UI
   - Core

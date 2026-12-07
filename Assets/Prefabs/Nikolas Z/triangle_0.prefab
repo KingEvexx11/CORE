@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4217942729355786738}
   - component: {fileID: 6116193543523899446}
-  m_Layer: 10
+  m_Layer: 7
   m_Name: Colliders
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -78,11 +78,9 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: -0.09412289, y: 0.6510596}
-      - {x: -0.8047486, y: 1.3625029}
-      - {x: -0.8048906, y: -0.5265218}
-      - {x: 1.0848838, y: -0.5272861}
-      - {x: 0.8134513, y: -0.25726634}
+    - - {x: 0.6740695, y: -0.34735003}
+      - {x: -1.2839768, y: -0.33460492}
+      - {x: -1.2767701, y: 0.6158748}
   m_UseDelaunayMesh: 1
 --- !u!1 &8409150081252945329
 GameObject:
@@ -95,7 +93,7 @@ GameObject:
   - component: {fileID: 7390866122754840367}
   - component: {fileID: 7778633724465434626}
   - component: {fileID: 4275137067258188521}
-  m_Layer: 10
+  m_Layer: 7
   m_Name: triangle_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -112,7 +110,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 6.866, y: 0.653, z: 0}
-  m_LocalScale: {x: 1, y: 0.6, z: 1}
+  m_LocalScale: {x: -1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4217942729355786738}

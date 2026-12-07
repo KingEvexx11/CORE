@@ -15,7 +15,7 @@ public class BouncePlatform : MonoBehaviour
         Rigidbody2D otherRb = collision.gameObject.GetComponent<Rigidbody2D>();
 
 
-        if (otherRb != null && otherRb.gravityScale != 0 && parentRb.gravityScale != 0)
+        if (otherRb != null && otherRb.gravityScale != 0 && parentRb.gravityScale != 0 && otherRb.bodyType != RigidbodyType2D.Static)
         {
             otherRb.linearVelocity = new Vector2(otherRb.linearVelocity.x, 0f);
 

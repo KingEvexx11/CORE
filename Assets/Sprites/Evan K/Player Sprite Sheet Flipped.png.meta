@@ -1,43 +1,43 @@
 fileFormatVersion: 2
-guid: b7d4f486e3d2dcb4fb0fad36c61cba7e
+guid: 05b0aaf3e294d1742914fb43ec2f7bfd
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -1007885558460739168
-    second: Player Sprite Sheet Fliped_0
+      213: 6890021654706006539
+    second: Player Sprite Sheet Flipped_0
   - first:
-      213: 1146909812379958856
-    second: Player Sprite Sheet Fliped_1
+      213: 773929603444263184
+    second: Player Sprite Sheet Flipped_1
   - first:
-      213: -4995303627454145879
-    second: Player Sprite Sheet Fliped_2
+      213: 6907886286330424328
+    second: Player Sprite Sheet Flipped_2
   - first:
-      213: -7506301489983222489
-    second: Player Sprite Sheet Fliped_3
+      213: 3536050989132141921
+    second: Player Sprite Sheet Flipped_3
   - first:
-      213: -6322731500182631267
-    second: Player Sprite Sheet Fliped_4
+      213: -8816777872196163112
+    second: Player Sprite Sheet Flipped_4
   - first:
-      213: -1969995938008909119
-    second: Player Sprite Sheet Fliped_5
+      213: -2186916028409052032
+    second: Player Sprite Sheet Flipped_5
   - first:
-      213: -8561731690674829261
-    second: Player Sprite Sheet Fliped_6
+      213: -2039119784629386726
+    second: Player Sprite Sheet Flipped_6
   - first:
-      213: -1189231524981042850
-    second: Player Sprite Sheet Fliped_7
+      213: 2615401210048962030
+    second: Player Sprite Sheet Flipped_7
   - first:
-      213: 2369777665813837345
-    second: Player Sprite Sheet Fliped_8
+      213: -4849241430497015774
+    second: Player Sprite Sheet Flipped_8
   - first:
-      213: -2881431053844192368
-    second: Player Sprite Sheet Fliped_9
+      213: -8042556517601794379
+    second: Player Sprite Sheet Flipped_9
   - first:
-      213: 319438105173630408
-    second: Player Sprite Sheet Fliped_10
+      213: 7796287390112541383
+    second: Player Sprite Sheet Flipped_10
   - first:
-      213: 6408326330219307167
-    second: Player Sprite Sheet Fliped_11
+      213: -7600697707170758930
+    second: Player Sprite Sheet Flipped_11
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -70,7 +70,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -84,7 +84,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 30
+  spritePixelsToUnits: 100
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -108,7 +108,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 0
+    textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -159,7 +159,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Player Sprite Sheet Fliped_0
+      name: Player Sprite Sheet Flipped_0
       rect:
         serializedVersion: 2
         x: 31
@@ -167,21 +167,21 @@ TextureImporter:
         width: 33
         height: 22
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0a193b1bc654302f0800000000000000
-      internalID: -1007885558460739168
+      spriteID: b0a2087a0364e9f50800000000000000
+      internalID: 6890021654706006539
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player Sprite Sheet Fliped_1
+      name: Player Sprite Sheet Flipped_1
       rect:
         serializedVersion: 2
         x: 98
@@ -189,21 +189,21 @@ TextureImporter:
         width: 33
         height: 22
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 84e3154d564aaef00800000000000000
-      internalID: 1146909812379958856
+      spriteID: 0194476bfdc8dba00800000000000000
+      internalID: 773929603444263184
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player Sprite Sheet Fliped_2
+      name: Player Sprite Sheet Flipped_2
       rect:
         serializedVersion: 2
         x: 160
@@ -211,65 +211,65 @@ TextureImporter:
         width: 33
         height: 22
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9aa106c21dd1daab0800000000000000
-      internalID: -4995303627454145879
+      spriteID: 80c64855afdbddf50800000000000000
+      internalID: 6907886286330424328
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player Sprite Sheet Fliped_3
+      name: Player Sprite Sheet Flipped_3
       rect:
         serializedVersion: 2
         x: 31
         y: 53
         width: 33
-        height: 21
+        height: 22
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 72d8090a09244d790800000000000000
-      internalID: -7506301489983222489
+      spriteID: 165d3eac3a3921130800000000000000
+      internalID: 3536050989132141921
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player Sprite Sheet Fliped_4
+      name: Player Sprite Sheet Flipped_4
       rect:
         serializedVersion: 2
         x: 98
-        y: 53
+        y: 51
         width: 33
-        height: 22
+        height: 24
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d9c017923352148a0800000000000000
-      internalID: -6322731500182631267
+      spriteID: 8d929301d3384a580800000000000000
+      internalID: -8816777872196163112
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player Sprite Sheet Fliped_5
+      name: Player Sprite Sheet Flipped_5
       rect:
         serializedVersion: 2
         x: 160
@@ -277,43 +277,43 @@ TextureImporter:
         width: 33
         height: 22
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1ca3402c12b29a4e0800000000000000
-      internalID: -1969995938008909119
+      spriteID: 084021d757386a1e0800000000000000
+      internalID: -2186916028409052032
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player Sprite Sheet Fliped_6
+      name: Player Sprite Sheet Flipped_6
       rect:
         serializedVersion: 2
         x: 31
         y: 26
         width: 33
-        height: 22
+        height: 25
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3384f1ba36e9e2980800000000000000
-      internalID: -8561731690674829261
+      spriteID: a12c1be0c5793b3e0800000000000000
+      internalID: -2039119784629386726
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player Sprite Sheet Fliped_7
+      name: Player Sprite Sheet Flipped_7
       rect:
         serializedVersion: 2
         x: 98
@@ -321,43 +321,43 @@ TextureImporter:
         width: 33
         height: 22
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e511fc59a300f7fe0800000000000000
-      internalID: -1189231524981042850
+      spriteID: eed58162b85cb4420800000000000000
+      internalID: 2615401210048962030
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player Sprite Sheet Fliped_8
+      name: Player Sprite Sheet Flipped_8
       rect:
         serializedVersion: 2
         x: 98
         y: 3
         width: 33
-        height: 22
+        height: 23
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 126fc7f3b3423e020800000000000000
-      internalID: 2369777665813837345
+      spriteID: 2284e118c9804bcb0800000000000000
+      internalID: -4849241430497015774
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player Sprite Sheet Fliped_9
+      name: Player Sprite Sheet Flipped_9
       rect:
         serializedVersion: 2
         x: 159
@@ -365,21 +365,21 @@ TextureImporter:
         width: 33
         height: 22
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 09366d619b91308d0800000000000000
-      internalID: -2881431053844192368
+      spriteID: 5b6a7526579136090800000000000000
+      internalID: -8042556517601794379
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player Sprite Sheet Fliped_10
+      name: Player Sprite Sheet Flipped_10
       rect:
         serializedVersion: 2
         x: 31
@@ -387,21 +387,21 @@ TextureImporter:
         width: 33
         height: 22
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8cd1992a34fde6400800000000000000
-      internalID: 319438105173630408
+      spriteID: 7cae386231af13c60800000000000000
+      internalID: 7796287390112541383
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player Sprite Sheet Fliped_11
+      name: Player Sprite Sheet Flipped_11
       rect:
         serializedVersion: 2
         x: 159
@@ -409,15 +409,15 @@ TextureImporter:
         width: 33
         height: 22
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f90218538d2fee850800000000000000
-      internalID: 6408326330219307167
+      spriteID: eeef5fe94b5e48690800000000000000
+      internalID: -7600697707170758930
       vertices: []
       indices: 
       edges: []
@@ -426,7 +426,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 654a427256a388a4c8a8d27b7f1ac80a
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -436,18 +436,18 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Player Sprite Sheet Fliped_0: -1007885558460739168
-      Player Sprite Sheet Fliped_1: 1146909812379958856
-      Player Sprite Sheet Fliped_10: 319438105173630408
-      Player Sprite Sheet Fliped_11: 6408326330219307167
-      Player Sprite Sheet Fliped_2: -4995303627454145879
-      Player Sprite Sheet Fliped_3: -7506301489983222489
-      Player Sprite Sheet Fliped_4: -6322731500182631267
-      Player Sprite Sheet Fliped_5: -1969995938008909119
-      Player Sprite Sheet Fliped_6: -8561731690674829261
-      Player Sprite Sheet Fliped_7: -1189231524981042850
-      Player Sprite Sheet Fliped_8: 2369777665813837345
-      Player Sprite Sheet Fliped_9: -2881431053844192368
+      Player Sprite Sheet Flipped_0: 6890021654706006539
+      Player Sprite Sheet Flipped_1: 773929603444263184
+      Player Sprite Sheet Flipped_10: 7796287390112541383
+      Player Sprite Sheet Flipped_11: -7600697707170758930
+      Player Sprite Sheet Flipped_2: 6907886286330424328
+      Player Sprite Sheet Flipped_3: 3536050989132141921
+      Player Sprite Sheet Flipped_4: -8816777872196163112
+      Player Sprite Sheet Flipped_5: -2186916028409052032
+      Player Sprite Sheet Flipped_6: -2039119784629386726
+      Player Sprite Sheet Flipped_7: 2615401210048962030
+      Player Sprite Sheet Flipped_8: -4849241430497015774
+      Player Sprite Sheet Flipped_9: -8042556517601794379
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

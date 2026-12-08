@@ -348,7 +348,7 @@ MonoBehaviour:
   _boxSize: {x: 0.67, y: 0.024}
   _boxLayer:
     serializedVersion: 2
-    m_Bits: 8
+    m_Bits: 1032
   rotationSpeed: 10
   spriteTransform: {fileID: 59034494404338681}
 --- !u!114 &5167969497810991515

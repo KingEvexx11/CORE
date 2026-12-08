@@ -7,6 +7,8 @@ public class BouncePlatform : MonoBehaviour
     [Tooltip("Amount of force that is outputed to the touched object (Higher the force, the more high up the object goes)")]
     public float bounceForce;
 
+    [SerializeField] private ParticleSystem effect;
+
     
 
     private void OnCollisionEnter2D(Collision2D collision)
@@ -21,6 +23,7 @@ public class BouncePlatform : MonoBehaviour
 
 
             otherRb.AddForce(Vector2.up * bounceForce, ForceMode2D.Impulse);
+            effect.Play();
         }
 
 

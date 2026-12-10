@@ -78,11 +78,9 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 0.41548252, y: -0.21967293}
-      - {x: 0.5686083, y: -0.2952786}
-      - {x: 0.6740695, y: -0.34735003}
-      - {x: -1.2839768, y: -0.33460492}
-      - {x: -1.2767701, y: 0.6158748}
+    - - {x: 0.6800815, y: -0.3513612}
+      - {x: -1.2806504, y: -0.35124463}
+      - {x: -1.2806001, y: 0.62353855}
   m_UseDelaunayMesh: 1
 --- !u!1 &8409150081252945329
 GameObject:
@@ -167,7 +165,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 104694740, guid: 5543323c499af4e40b396af41bba5318, type: 3}
+  m_Sprite: {fileID: 1348054004, guid: 79757673b84a8a0418612c63c5cb657f, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0

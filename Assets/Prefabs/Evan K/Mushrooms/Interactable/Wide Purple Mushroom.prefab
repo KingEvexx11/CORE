@@ -324,7 +324,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5129518111887661744}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Light Spots
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -578,7 +578,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2420093683376174717}
   - component: {fileID: 6324283771820408798}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Stalk
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -869,7 +869,7 @@ GameObject:
   - component: {fileID: 3673223588869531374}
   - component: {fileID: 1431690259494920140}
   - component: {fileID: 5482487997380372337}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Bounce
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5829,7 +5829,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4017659904738443802}
   - component: {fileID: 3024151713802435984}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Wide Purple Mushroom
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6312,7 +6312,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6279057501404245403}
   - component: {fileID: 5810572239891347118}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Sprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}

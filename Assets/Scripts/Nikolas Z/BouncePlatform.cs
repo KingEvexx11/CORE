@@ -9,7 +9,13 @@ public class BouncePlatform : MonoBehaviour
 
     [SerializeField] private ParticleSystem effect;
 
-    
+    private Animator anim;
+
+    private void Awake()
+    {
+        anim = GetComponentInParent<Animator>();
+    }
+
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
@@ -24,6 +30,7 @@ public class BouncePlatform : MonoBehaviour
 
             otherRb.AddForce(Vector2.up * bounceForce, ForceMode2D.Impulse);
             effect.Play();
+            anim.SetTrigger("Trigger");
         }
 
 

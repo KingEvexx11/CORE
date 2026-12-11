@@ -5052,6 +5052,7 @@ GameObject:
   - component: {fileID: 3348217804725022526}
   - component: {fileID: 1140576935035545632}
   - component: {fileID: 4712719162874040976}
+  - component: {fileID: 4210403237059266272}
   m_Layer: 0
   m_Name: Large Wide Glowing Mushroom
   m_TagString: Untagged
@@ -5188,6 +5189,28 @@ MonoBehaviour:
           m_Image: {fileID: 2800000, guid: 68e5bb6e60bebc046b26d3c3100a523b, type: 3}
           m_Tooltip: 
           m_TextWithWhitespace: "Freeform\u200B"
+--- !u!95 &4210403237059266272
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8934225137816879494}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: b3770ea73c3a30f4c849873d4fd5349e, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &9168698347672825431
 GameObject:
   m_ObjectHideFlags: 0

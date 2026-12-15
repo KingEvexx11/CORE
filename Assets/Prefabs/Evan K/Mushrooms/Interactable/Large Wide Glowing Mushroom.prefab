@@ -49,6 +49,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BouncePlatform
   bounceForce: 12.4
   effect: {fileID: 547095379308767281}
+  _boxOffset: {x: 0, y: -1.68}
+  _boxSize: {x: 1.59, y: 0.22}
+  _boxLayer:
+    serializedVersion: 2
+    m_Bits: 136
 --- !u!60 &2236577796545664497
 PolygonCollider2D:
   m_ObjectHideFlags: 0

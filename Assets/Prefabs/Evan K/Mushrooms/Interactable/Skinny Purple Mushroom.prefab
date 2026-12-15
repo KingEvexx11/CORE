@@ -600,6 +600,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BouncePlatform
   bounceForce: 7.5
   effect: {fileID: 7673574806732459092}
+  _boxOffset: {x: 0.07825, y: -0.39}
+  _boxSize: {x: 0.25, y: 0.11}
+  _boxLayer:
+    serializedVersion: 2
+    m_Bits: 136
 --- !u!198 &7673574806732459092
 ParticleSystem:
   m_ObjectHideFlags: 0

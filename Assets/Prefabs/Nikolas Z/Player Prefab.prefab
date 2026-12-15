@@ -303,7 +303,7 @@ Transform:
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0.09104304, y: 0.34096563, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 6726420029166002360}
   - {fileID: 7373376729031567803}
@@ -448,7 +448,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerScript
   _topSpeed: 4
-  _accel: 675
+  _accel: 750
   _jumpHeight: 0
   _boxOffset: {x: 0, y: -0.29}
   _boxSize: {x: 0.67, y: 0.024}

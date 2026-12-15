@@ -220,7 +220,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wide Glow Mushroom 2
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 3024151713802435984, guid: 3275426fb850b11489ca6b035bf44e4b, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []

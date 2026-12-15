@@ -178,8 +178,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Start
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 14b448d868f391a4bb9527a5b0b57c8e, type: 2}
-  m_sharedMaterial: {fileID: 2820317961327230873, guid: 14b448d868f391a4bb9527a5b0b57c8e, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 56ce5fe114a96cf498022bf92c646663, type: 2}
+  m_sharedMaterial: {fileID: 2110835851959365115, guid: 56ce5fe114a96cf498022bf92c646663, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -203,7 +203,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 72.9
+  m_fontSize: 80.35
   m_fontSizeBase: 24
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -527,8 +527,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Credits
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 14b448d868f391a4bb9527a5b0b57c8e, type: 2}
-  m_sharedMaterial: {fileID: 2820317961327230873, guid: 14b448d868f391a4bb9527a5b0b57c8e, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 56ce5fe114a96cf498022bf92c646663, type: 2}
+  m_sharedMaterial: {fileID: 2110835851959365115, guid: 56ce5fe114a96cf498022bf92c646663, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -552,7 +552,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 72.9
+  m_fontSize: 76.5
   m_fontSizeBase: 24
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -1453,8 +1453,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Quit
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 14b448d868f391a4bb9527a5b0b57c8e, type: 2}
-  m_sharedMaterial: {fileID: 2820317961327230873, guid: 14b448d868f391a4bb9527a5b0b57c8e, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 56ce5fe114a96cf498022bf92c646663, type: 2}
+  m_sharedMaterial: {fileID: 2110835851959365115, guid: 56ce5fe114a96cf498022bf92c646663, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1478,7 +1478,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 72.9
+  m_fontSize: 80.35
   m_fontSizeBase: 24
   m_fontWeight: 400
   m_enableAutoSizing: 1

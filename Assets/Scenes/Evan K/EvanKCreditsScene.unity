@@ -321,8 +321,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Back to Credits
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 14b448d868f391a4bb9527a5b0b57c8e, type: 2}
-  m_sharedMaterial: {fileID: 2820317961327230873, guid: 14b448d868f391a4bb9527a5b0b57c8e, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 56ce5fe114a96cf498022bf92c646663, type: 2}
+  m_sharedMaterial: {fileID: 2110835851959365115, guid: 56ce5fe114a96cf498022bf92c646663, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -799,8 +799,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Evan K
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 14b448d868f391a4bb9527a5b0b57c8e, type: 2}
-  m_sharedMaterial: {fileID: 2820317961327230873, guid: 14b448d868f391a4bb9527a5b0b57c8e, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 56ce5fe114a96cf498022bf92c646663, type: 2}
+  m_sharedMaterial: {fileID: 2110835851959365115, guid: 56ce5fe114a96cf498022bf92c646663, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1028,8 +1028,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Back to  Start
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 14b448d868f391a4bb9527a5b0b57c8e, type: 2}
-  m_sharedMaterial: {fileID: 2820317961327230873, guid: 14b448d868f391a4bb9527a5b0b57c8e, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 56ce5fe114a96cf498022bf92c646663, type: 2}
+  m_sharedMaterial: {fileID: 2110835851959365115, guid: 56ce5fe114a96cf498022bf92c646663, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []

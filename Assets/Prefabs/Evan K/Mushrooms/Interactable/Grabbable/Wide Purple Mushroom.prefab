@@ -867,11 +867,8 @@ GameObject:
   - component: {fileID: 7105098289160476251}
   - component: {fileID: 2852266443940815801}
   - component: {fileID: 3673223588869531374}
-<<<<<<< HEAD:Assets/Prefabs/Evan K/Mushrooms/Interactable/Grabbable/Wide Purple Mushroom.prefab
-=======
   - component: {fileID: 1431690259494920140}
   - component: {fileID: 5482487997380372337}
->>>>>>> Nik's-Branch:Assets/Prefabs/Evan K/Mushrooms/Interactable/Wide Purple Mushroom.prefab
   m_Layer: 7
   m_Name: Bounce
   m_TagString: Untagged
@@ -961,7 +958,7 @@ MonoBehaviour:
   bounceForce: 10
   effect: {fileID: 1431690259494920140}
   _boxOffset: {x: 0, y: -0.45}
-  _boxSize: {x: 0.39, y: 0.16}
+  _boxSize: {x: 0.33, y: 0.11}
   _boxLayer:
     serializedVersion: 2
     m_Bits: 136
@@ -5837,10 +5834,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4017659904738443802}
   - component: {fileID: 3024151713802435984}
-<<<<<<< HEAD:Assets/Prefabs/Evan K/Mushrooms/Interactable/Grabbable/Wide Purple Mushroom.prefab
-=======
   - component: {fileID: 5305046984149933403}
->>>>>>> Nik's-Branch:Assets/Prefabs/Evan K/Mushrooms/Interactable/Wide Purple Mushroom.prefab
   m_Layer: 7
   m_Name: Wide Purple Mushroom
   m_TagString: Untagged
@@ -6413,9 +6407,9 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 287995811
-  m_SortingLayer: 3
-  m_SortingOrder: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 1558682579063090193, guid: 670fc108298235e4599571bf68cba846, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}

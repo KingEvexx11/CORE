@@ -5056,7 +5056,6 @@ GameObject:
   m_Component:
   - component: {fileID: 4017659904738443802}
   - component: {fileID: 3024151713802435984}
-  - component: {fileID: 878464517855809287}
   - component: {fileID: -6672783676405758441}
   - component: {fileID: 264634368668232220}
   m_Layer: 7
@@ -5295,8 +5294,8 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 287995811
-  m_SortingLayer: 1
-  m_SortingOrder: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 666857110961354827, guid: 70ff1af73ca0ab64b976e48d9329caba, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}

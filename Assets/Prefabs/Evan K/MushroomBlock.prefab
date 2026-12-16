@@ -80,8 +80,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 287995811
+  m_SortingLayer: 1
   m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 2315363674298827880, guid: 61e9170469c06a94b8f8f5ab301d9663, type: 3}
@@ -219,6 +219,62 @@ PrefabInstance:
     - target: {fileID: 5656449676825955010, guid: 3275426fb850b11489ca6b035bf44e4b, type: 3}
       propertyPath: m_Name
       value: Wide Glow Mushroom 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5810572239891347118, guid: 3275426fb850b11489ca6b035bf44e4b, type: 3}
+      propertyPath: m_SortingLayer
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5810572239891347118, guid: 3275426fb850b11489ca6b035bf44e4b, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5810572239891347118, guid: 3275426fb850b11489ca6b035bf44e4b, type: 3}
+      propertyPath: m_SortingLayerID
+      value: 287995811
+      objectReference: {fileID: 0}
+    - target: {fileID: 7339764699366217499, guid: 3275426fb850b11489ca6b035bf44e4b, type: 3}
+      propertyPath: m_ApplyToSortingLayers.Array.size
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 7339764699366217499, guid: 3275426fb850b11489ca6b035bf44e4b, type: 3}
+      propertyPath: 'm_ApplyToSortingLayers.Array.data[0]'
+      value: -1688757277
+      objectReference: {fileID: 0}
+    - target: {fileID: 7339764699366217499, guid: 3275426fb850b11489ca6b035bf44e4b, type: 3}
+      propertyPath: 'm_ApplyToSortingLayers.Array.data[1]'
+      value: 678835869
+      objectReference: {fileID: 0}
+    - target: {fileID: 7339764699366217499, guid: 3275426fb850b11489ca6b035bf44e4b, type: 3}
+      propertyPath: 'm_ApplyToSortingLayers.Array.data[2]'
+      value: -895850731
+      objectReference: {fileID: 0}
+    - target: {fileID: 7339764699366217499, guid: 3275426fb850b11489ca6b035bf44e4b, type: 3}
+      propertyPath: 'm_ApplyToSortingLayers.Array.data[3]'
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7339764699366217499, guid: 3275426fb850b11489ca6b035bf44e4b, type: 3}
+      propertyPath: 'm_ApplyToSortingLayers.Array.data[4]'
+      value: 287995811
+      objectReference: {fileID: 0}
+    - target: {fileID: 7339764699366217499, guid: 3275426fb850b11489ca6b035bf44e4b, type: 3}
+      propertyPath: 'm_ApplyToSortingLayers.Array.data[5]'
+      value: -1100116529
+      objectReference: {fileID: 0}
+    - target: {fileID: 7339764699366217499, guid: 3275426fb850b11489ca6b035bf44e4b, type: 3}
+      propertyPath: 'm_ApplyToSortingLayers.Array.data[6]'
+      value: -115105367
+      objectReference: {fileID: 0}
+    - target: {fileID: 7339764699366217499, guid: 3275426fb850b11489ca6b035bf44e4b, type: 3}
+      propertyPath: 'm_ApplyToSortingLayers.Array.data[7]'
+      value: 1334905781
+      objectReference: {fileID: 0}
+    - target: {fileID: 7339764699366217499, guid: 3275426fb850b11489ca6b035bf44e4b, type: 3}
+      propertyPath: 'm_ApplyToSortingLayers.Array.data[8]'
+      value: 850519975
+      objectReference: {fileID: 0}
+    - target: {fileID: 7339764699366217499, guid: 3275426fb850b11489ca6b035bf44e4b, type: 3}
+      propertyPath: 'm_ApplyToSortingLayers.Array.data[9]'
+      value: -646326315
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 3024151713802435984, guid: 3275426fb850b11489ca6b035bf44e4b, type: 3}

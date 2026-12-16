@@ -66,7 +66,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: -0.22}
+  m_Offset: {x: 0.01, y: -0.13}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -76,7 +76,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.45, y: 1.05}
+  m_Size: {x: 0.26, y: 0.46}
   m_EdgeRadius: 0
 --- !u!1 &4598025003056458791
 GameObject:
@@ -157,11 +157,11 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 0, y: 0.74}
-      - {x: -0.59, y: 0.47}
-      - {x: -0.55, y: 0.13}
-      - {x: 0.54, y: 0.13}
-      - {x: 0.59, y: 0.47}
+    - - {x: 0, y: 0.34}
+      - {x: -0.38, y: 0.13}
+      - {x: -0.28, y: -0.07}
+      - {x: 0.26, y: -0.07}
+      - {x: 0.38, y: 0.1}
   m_UseDelaunayMesh: 1
 --- !u!114 &3673223588869531374
 MonoBehaviour:
@@ -187,7 +187,7 @@ GameObject:
   - component: {fileID: 4017659904738443802}
   - component: {fileID: 3024151713802435984}
   m_Layer: 7
-  m_Name: Large Skinny Purple Mushroom
+  m_Name: Purple Mushroom
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -315,11 +315,11 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 287995811
+  m_SortingLayer: 3
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 293106201890445966, guid: 21d7c2e1855eb1242bac7429be032576, type: 3}
+  m_Sprite: {fileID: -330295818069393588, guid: 93c4bb39b0806474d9ee2d195e157fbb, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0

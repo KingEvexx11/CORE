@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: b1b10271f2b41034cb74cd0f158eff96
+guid: 777489176f85a504cbc5c4cc0c8946a9
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 279919546456459192
-    second: Spring_0
+      213: 2990047078406081354
+    second: TelephonePoleWireCity_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -126,13 +126,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Spring_0
+      name: TelephonePoleWireCity_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 32
-        height: 21
+        x: 9
+        y: 128
+        width: 290
+        height: 30
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -141,8 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8b7c93c285972e300800000000000000
-      internalID: 279919546456459192
+      spriteID: a4bc612d9f7ce7920800000000000000
+      internalID: 2990047078406081354
       vertices: []
       indices: 
       edges: []
@@ -161,7 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Spring_0: 279919546456459192
+      TelephonePoleWireCity_0: 2990047078406081354
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

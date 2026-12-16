@@ -78,8 +78,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: -895850731
-  m_SortingLayer: -1
+  m_SortingLayerID: -1423276327
+  m_SortingLayer: -6
   m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -8616336618797269907, guid: 01447161c882c4048b074fde542771c4, type: 3}
@@ -117,7 +117,7 @@ MonoBehaviour:
   m_Intensity: 1
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: e39b579b9d36762815679aca00000000a3772a11cf8d6dbea9a123f9b50b914fa7e7b132d5d779d9
+  m_ApplyToSortingLayers: e39b579b9d36762815679aca00000000a3772a11cf8d6dbea9a123f9b50b914fa7e7b132d5d779d9a917994fd71af88a0fda9990bd30b9175b22df66d9862aabff2085c3d9fc193e0b99beb9
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -159,14 +159,14 @@ MonoBehaviour:
       data:
         m_SelectedHashCode: 1
         m_SelectedSource:
-          rid: 7480764132277354500
+          rid: 7480764132277354502
         m_Provider2DCache:
           rid: 7480764132277354497
     - rid: 7480764132277354497
       type: {class: 'Provider2DCache`1[[UnityEngine.Rendering.Universal.Light2DProvider, Unity.RenderPipelines.Universal.2D.Runtime]]', ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data:
         m_Cache: []
-    - rid: 7480764132277354500
+    - rid: 7480764132277354502
       type: {class: Light2DSource_BuiltIn, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data:
         m_HashCode: 4

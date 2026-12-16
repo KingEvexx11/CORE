@@ -89,11 +89,8 @@ GameObject:
   - component: {fileID: 7105098289160476251}
   - component: {fileID: 2852266443940815801}
   - component: {fileID: 3673223588869531374}
-<<<<<<< HEAD:Assets/Prefabs/Evan K/Mushrooms/Interactable/Grabbable/Wide Glow Mushroom 2.prefab
-=======
   - component: {fileID: 120718173002385415}
   - component: {fileID: 7025224720786354102}
->>>>>>> Nik's-Branch:Assets/Prefabs/Evan K/Mushrooms/Interactable/Wide Glow Mushroom 2.prefab
   m_Layer: 7
   m_Name: Bounce
   m_TagString: Untagged
@@ -5060,10 +5057,7 @@ GameObject:
   - component: {fileID: 4017659904738443802}
   - component: {fileID: 3024151713802435984}
   - component: {fileID: 7339764699366217499}
-<<<<<<< HEAD:Assets/Prefabs/Evan K/Mushrooms/Interactable/Grabbable/Wide Glow Mushroom 2.prefab
-=======
   - component: {fileID: 8062933729477489903}
->>>>>>> Nik's-Branch:Assets/Prefabs/Evan K/Mushrooms/Interactable/Wide Glow Mushroom 2.prefab
   m_Layer: 7
   m_Name: Wide Glow Mushroom 2
   m_TagString: Untagged
@@ -5299,8 +5293,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 287995811
-  m_SortingLayer: 1
+  m_SortingLayerID: 1725899355
+  m_SortingLayer: -4
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -622451989559460084, guid: 3bb6d394a17f86e47943401d526c2290, type: 3}

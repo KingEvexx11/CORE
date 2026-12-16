@@ -72,7 +72,7 @@ public class PlayerScript : MonoBehaviour
         float worldZ = Mathf.DeltaAngle(0f, transform.eulerAngles.z);
        
 
-        if(Mathf.Abs(worldZ) > 29f)
+        if(Mathf.Abs(worldZ) > 25f)
         {
             _accel = accelOnSlope;
         }
@@ -137,28 +137,7 @@ public class PlayerScript : MonoBehaviour
     }
 
 
-    //private void OnCollisionEnter2D(Collision2D collision)
-    //{
-    //    anim.SetBool("IsGrounded", true);
-    //}
-
-
-    //private void OnCollisionStay2D(Collision2D collision)
-    //{
-    //    anim.SetBool("IsGrounded", true);
-    //}
-
-
-    //private void OnCollisionExit2D(Collision2D collision)
-    //{
-    //    anim.SetBool("IsGrounded", false);
-    //}
-
-
-
-
-
-
+   
 
     private bool IsGrounded()
     {

@@ -5056,7 +5056,6 @@ GameObject:
   m_Component:
   - component: {fileID: 4017659904738443802}
   - component: {fileID: 3024151713802435984}
-  - component: {fileID: 878464517855809287}
   - component: {fileID: -6672783676405758441}
   - component: {fileID: 264634368668232220}
   m_Layer: 7
@@ -5131,11 +5130,11 @@ MonoBehaviour:
   m_SelectionSources:
     rid: 5562056186719895556
   m_FalloffIntensity: 0.5
-  m_Color: {r: 0.20825918, g: 0.6792453, b: 0.55553687, a: 1}
+  m_Color: {r: 0.5990566, g: 0.996074, b: 1, a: 1}
   m_Intensity: 5
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: e39b579b9d36762815679aca00000000a3772a11cf8d6dbea9a123f9b50b914fa7e7b132d5d779d9
+  m_ApplyToSortingLayers: e39b579b9d36762815679aca00000000a3772a11cf8d6dbea9a123f9b50b914fa7e7b132d5d779d9a917994fd71af88a0fda9990bd30b9175b22df66d9862aabff2085c3d9fc193e0b99beb9
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -5294,8 +5293,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 287995811
-  m_SortingLayer: 1
+  m_SortingLayerID: 1725899355
+  m_SortingLayer: -4
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 666857110961354827, guid: 70ff1af73ca0ab64b976e48d9329caba, type: 3}

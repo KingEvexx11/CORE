@@ -427,7 +427,7 @@ MonoBehaviour:
   bounceForce: 7.5
   effect: {fileID: 8595075943933280321}
   _boxOffset: {x: 0, y: -0.76}
-  _boxSize: {x: 0.6, y: 0.06}
+  _boxSize: {x: 0.375, y: 0.06}
   _boxLayer:
     serializedVersion: 2
     m_Bits: 136

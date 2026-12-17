@@ -57,7 +57,7 @@ MonoBehaviour:
   m_Intensity: 1
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 0000000093a892ed938e60341d2736c123b68103
+  m_ApplyToSortingLayers: 0000000093a892ed938e60341d2736c123b68103a9a123f9a3772a11
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -194,8 +194,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 58832419
-  m_SortingLayer: 0
+  m_SortingLayerID: 1334905781
+  m_SortingLayer: 6
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 9013852357317733798, guid: 765a73cf92ee1e24ea3f2fe75e44b38e, type: 3}

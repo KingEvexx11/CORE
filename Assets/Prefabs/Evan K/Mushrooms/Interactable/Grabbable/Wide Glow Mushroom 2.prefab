@@ -180,7 +180,7 @@ MonoBehaviour:
   bounceForce: 10
   effect: {fileID: 120718173002385415}
   _boxOffset: {x: 0, y: -0.39}
-  _boxSize: {x: 0.39, y: 0.14}
+  _boxSize: {x: 0.32, y: 0.14}
   _boxLayer:
     serializedVersion: 2
     m_Bits: 136
@@ -5134,7 +5134,7 @@ MonoBehaviour:
   m_Intensity: 1
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 0000000093a892ed938e60341d2736c123b68103
+  m_ApplyToSortingLayers: e39b579b9d36762815679aca00000000a3772a11cf8d6dbea9a123f9b50b914fa7e7b132d5d779d9
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -5293,9 +5293,9 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
+  m_SortingLayerID: 287995811
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: -622451989559460084, guid: 3bb6d394a17f86e47943401d526c2290, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}

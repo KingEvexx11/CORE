@@ -427,7 +427,7 @@ MonoBehaviour:
   bounceForce: 7.5
   effect: {fileID: 8595075943933280321}
   _boxOffset: {x: 0, y: -0.76}
-  _boxSize: {x: 0.6, y: 0.06}
+  _boxSize: {x: 0.375, y: 0.06}
   _boxLayer:
     serializedVersion: 2
     m_Bits: 136
@@ -5771,9 +5771,9 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
+  m_SortingLayerID: 287995811
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 293106201890445966, guid: 21d7c2e1855eb1242bac7429be032576, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}

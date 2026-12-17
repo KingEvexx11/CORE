@@ -141,12 +141,12 @@ PolygonCollider2D:
     m_Paths:
     - - {x: -0.5, y: 0.5}
       - {x: -1.9050903, y: 0.58502007}
-      - {x: -4.7081757, y: 0.95744705}
-      - {x: -5.885742, y: 0.59046745}
+      - {x: -4.5520096, y: 0.7532889}
+      - {x: -4.3501015, y: 0.13678473}
       - {x: -0.5, y: -0.5}
       - {x: 0.5, y: -0.5}
-      - {x: 6.465271, y: 0.79877794}
-      - {x: 4.7846527, y: 1.4596487}
+      - {x: 4.461132, y: 0.60596186}
+      - {x: 3.405182, y: 0.75644153}
       - {x: 1.9617615, y: 0.5736885}
       - {x: 0.5, y: 0.5}
   m_UseDelaunayMesh: 1
@@ -175,9 +175,9 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5696588149769132734}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -0.09, y: -0.5048, z: 0}
-  m_LocalScale: {x: 1, y: 1.1474, z: 1}
+  m_LocalScale: {x: -1, y: 1.1474, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4767538944699390182}
@@ -228,8 +228,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1082106483
+  m_SortingLayer: 2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2984498241949144008, guid: 9b0f8833fbb290f4cb6695b0f3de63fe, type: 3}

@@ -115,8 +115,8 @@ GameObject:
   m_Component:
   - component: {fileID: 6320273476930612007}
   - component: {fileID: 8566806985440504216}
-  m_Layer: 7
   - component: {fileID: 1239310929880591296}
+  m_Layer: 7
   m_Name: Large Wide Purple Mushroom
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -841,8 +841,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 287995811
-  m_SortingLayer: 3
+  m_SortingLayerID: 1725899355
+  m_SortingLayer: -4
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 509776996354095736, guid: 62b3b58cb2d9b454d989419c981a0b01, type: 3}

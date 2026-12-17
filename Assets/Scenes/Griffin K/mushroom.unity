@@ -279,6 +279,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BouncePlatform
   bounceForce: 12
+  effect: {fileID: 0}
+  _boxOffset: {x: 0, y: 0}
+  _boxSize: {x: 0, y: 0}
+  _boxLayer:
+    serializedVersion: 2
+    m_Bits: 0
 --- !u!1001 &26494088
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -610,105 +616,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 5630075998110003751, guid: c903ce9237e75cd488e6e26970787911, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 125133085}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c903ce9237e75cd488e6e26970787911, type: 3}
 --- !u!4 &125133083 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4413323953483861075, guid: c903ce9237e75cd488e6e26970787911, type: 3}
   m_PrefabInstance: {fileID: 125133082}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &125133084 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5630075998110003751, guid: c903ce9237e75cd488e6e26970787911, type: 3}
-  m_PrefabInstance: {fileID: 125133082}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &125133085
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 125133084}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
-  m_ComponentVersion: 4
-  m_LightType: 1
-  m_BlendStyleIndex: 0
-  m_Light2DProvider:
-    rid: -2
-  m_SelectionSources:
-    rid: 7480764110541422605
-  m_FalloffIntensity: 0.5
-  m_Color: {r: 0.5990566, g: 0.996074, b: 1, a: 1}
-  m_Intensity: 1
-  m_LightVolumeIntensity: 1
-  m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 00000000e39b579b9d36762815679acaa3772a11cf8d6dbea9a123f9b50b914fa7e7b132d5d779d9
-  m_LightCookieSprite: {fileID: 0}
-  m_DeprecatedPointLightCookieSprite: {fileID: 0}
-  m_LightOrder: 0
-  m_AlphaBlendOnOverlap: 0
-  m_OverlapOperation: 0
-  m_NormalMapDistance: 3
-  m_NormalMapQuality: 2
-  m_UseNormalMap: 0
-  m_ShadowsEnabled: 1
-  m_ShadowIntensity: 0.75
-  m_ShadowSoftness: 0.3
-  m_ShadowSoftnessFalloffIntensity: 0.5
-  m_ShadowVolumeIntensityEnabled: 0
-  m_ShadowVolumeIntensity: 0.75
-  m_LocalBounds:
-    m_Center: {x: -0.0002501011, y: 2.4999, z: 0}
-    m_Extent: {x: 5.50045, y: 5.5009003, z: 0}
-  m_PointLightInnerAngle: 360
-  m_PointLightOuterAngle: 360
-  m_PointLightInnerRadius: 0
-  m_PointLightOuterRadius: 1
-  m_ShapeLightParametricSides: 5
-  m_ShapeLightParametricAngleOffset: 0
-  m_ShapeLightParametricRadius: 1
-  m_ShapeLightFalloffSize: 3
-  m_ShapeLightFalloffOffset: {x: 0, y: 0}
-  m_ShapePath:
-  - {x: -2.5, y: 0, z: 0}
-  - {x: 2.5, y: 0, z: 0}
-  - {x: 2.5, y: 5, z: 0}
-  - {x: -2.5, y: 5, z: 0}
-  references:
-    version: 2
-    RefIds:
-    - rid: -2
-      type: {class: , ns: , asm: }
-    - rid: 7480764110541422605
-      type: {class: Light2DProviderSources, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
-      data:
-        m_SelectedHashCode: 1
-        m_SelectedSource:
-          rid: 7480764110541422608
-        m_Provider2DCache:
-          rid: 7480764110541422606
-    - rid: 7480764110541422606
-      type: {class: 'Provider2DCache`1[[UnityEngine.Rendering.Universal.Light2DProvider, Unity.RenderPipelines.Universal.2D.Runtime]]', ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
-      data:
-        m_Cache: []
-    - rid: 7480764110541422608
-      type: {class: Light2DSource_BuiltIn, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
-      data:
-        m_HashCode: 4
-        m_SourceType: 1
-        m_MenuPriority: 0
-        m_MenuName:
-          m_Text: Freeform
-          m_Image: {fileID: 2800000, guid: 68e5bb6e60bebc046b26d3c3100a523b, type: 3}
-          m_Tooltip: 
-          m_TextWithWhitespace: "Freeform\u200B"
 --- !u!1001 &144223043
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1011,6 +925,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BouncePlatform
   bounceForce: 10
+  effect: {fileID: 0}
+  _boxOffset: {x: 0, y: 0}
+  _boxSize: {x: 0, y: 0}
+  _boxLayer:
+    serializedVersion: 2
+    m_Bits: 0
 --- !u!4 &203089590 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7390866122754840367, guid: ffd9cdfff909c1d42968f168a11f6002, type: 3}
@@ -1112,7 +1032,7 @@ MonoBehaviour:
   m_Intensity: 1
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: e39b579b9d36762815679aca00000000a3772a11cf8d6dbea9a123f9b50b914fa7e7b132d5d779d9
+  m_ApplyToSortingLayers: e39b579b9d36762815679aca00000000a3772a11cf8d6dbea9a123f9b50b914fa7e7b132d5d779d9a917994fd71af88a0fda9990bd30b9175b22df66d9862aabff2085c3d9fc193e0b99beb9
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -1349,7 +1269,7 @@ MonoBehaviour:
   m_Intensity: 1
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 00000000e39b579b9d36762815679acaa3772a11cf8d6dbea9a123f9b50b914fa7e7b132d5d779d9
+  m_ApplyToSortingLayers: 00000000e39b579b9d36762815679acaa3772a11cf8d6dbea9a123f9b50b914fa7e7b132d5d779d9a917994fd71af88a0fda9990bd30b9175b22df66d9862aabff2085c3d9fc193e0b99beb9
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -1433,6 +1353,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BouncePlatform
   bounceForce: 12
+  effect: {fileID: 0}
+  _boxOffset: {x: 0, y: 0}
+  _boxSize: {x: 0, y: 0}
+  _boxLayer:
+    serializedVersion: 2
+    m_Bits: 0
 --- !u!1001 &348516635
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1661,6 +1587,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BouncePlatform
   bounceForce: 9
+  effect: {fileID: 0}
+  _boxOffset: {x: 0, y: 0}
+  _boxSize: {x: 0, y: 0}
+  _boxLayer:
+    serializedVersion: 2
+    m_Bits: 0
 --- !u!4 &408744017 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6382900705335923917, guid: 70c22e87b5d753845a36ef57aa4b2c2b, type: 3}
@@ -1897,6 +1829,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BouncePlatform
   bounceForce: 10
+  effect: {fileID: 0}
+  _boxOffset: {x: 0, y: 0}
+  _boxSize: {x: 0, y: 0}
+  _boxLayer:
+    serializedVersion: 2
+    m_Bits: 0
 --- !u!1 &485381886 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6318572913946038958, guid: 70c22e87b5d753845a36ef57aa4b2c2b, type: 3}
@@ -1920,6 +1858,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BouncePlatform
   bounceForce: 10
+  effect: {fileID: 0}
+  _boxOffset: {x: 0, y: 0}
+  _boxSize: {x: 0, y: 0}
+  _boxLayer:
+    serializedVersion: 2
+    m_Bits: 0
 --- !u!1001 &498868137
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1975,105 +1919,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 4977507218989619300, guid: 72d4a1b6cb15d1048a6ea1b6c5aecdcc, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 498868140}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 72d4a1b6cb15d1048a6ea1b6c5aecdcc, type: 3}
 --- !u!4 &498868138 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7144539303954611159, guid: 72d4a1b6cb15d1048a6ea1b6c5aecdcc, type: 3}
   m_PrefabInstance: {fileID: 498868137}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &498868139 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4977507218989619300, guid: 72d4a1b6cb15d1048a6ea1b6c5aecdcc, type: 3}
-  m_PrefabInstance: {fileID: 498868137}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &498868140
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 498868139}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
-  m_ComponentVersion: 4
-  m_LightType: 1
-  m_BlendStyleIndex: 0
-  m_Light2DProvider:
-    rid: -2
-  m_SelectionSources:
-    rid: 7480764110541422617
-  m_FalloffIntensity: 0.5
-  m_Color: {r: 0.5990566, g: 0.996074, b: 1, a: 1}
-  m_Intensity: 1
-  m_LightVolumeIntensity: 1
-  m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: e39b579b9d36762815679aca00000000a3772a11cf8d6dbea9a123f9b50b914fa7e7b132d5d779d9
-  m_LightCookieSprite: {fileID: 0}
-  m_DeprecatedPointLightCookieSprite: {fileID: 0}
-  m_LightOrder: 0
-  m_AlphaBlendOnOverlap: 0
-  m_OverlapOperation: 0
-  m_NormalMapDistance: 3
-  m_NormalMapQuality: 2
-  m_UseNormalMap: 0
-  m_ShadowsEnabled: 1
-  m_ShadowIntensity: 0.75
-  m_ShadowSoftness: 0.3
-  m_ShadowSoftnessFalloffIntensity: 0.5
-  m_ShadowVolumeIntensityEnabled: 0
-  m_ShadowVolumeIntensity: 0.75
-  m_LocalBounds:
-    m_Center: {x: -0.00024998188, y: -0.000100016594, z: 0}
-    m_Extent: {x: 1.00045, y: 1.0009, z: 0}
-  m_PointLightInnerAngle: 360
-  m_PointLightOuterAngle: 360
-  m_PointLightInnerRadius: 0
-  m_PointLightOuterRadius: 1
-  m_ShapeLightParametricSides: 5
-  m_ShapeLightParametricAngleOffset: 0
-  m_ShapeLightParametricRadius: 1
-  m_ShapeLightFalloffSize: 0.5
-  m_ShapeLightFalloffOffset: {x: 0, y: 0}
-  m_ShapePath:
-  - {x: -0.5, y: -0.5, z: 0}
-  - {x: 0.5, y: -0.5, z: 0}
-  - {x: 0.5, y: 0.5, z: 0}
-  - {x: -0.5, y: 0.5, z: 0}
-  references:
-    version: 2
-    RefIds:
-    - rid: -2
-      type: {class: , ns: , asm: }
-    - rid: 7480764110541422617
-      type: {class: Light2DProviderSources, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
-      data:
-        m_SelectedHashCode: 1
-        m_SelectedSource:
-          rid: 7480764110541422619
-        m_Provider2DCache:
-          rid: 7480764110541422618
-    - rid: 7480764110541422618
-      type: {class: 'Provider2DCache`1[[UnityEngine.Rendering.Universal.Light2DProvider, Unity.RenderPipelines.Universal.2D.Runtime]]', ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
-      data:
-        m_Cache: []
-    - rid: 7480764110541422619
-      type: {class: Light2DSource_BuiltIn, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
-      data:
-        m_HashCode: 4
-        m_SourceType: 1
-        m_MenuPriority: 0
-        m_MenuName:
-          m_Text: Freeform
-          m_Image: {fileID: 2800000, guid: 68e5bb6e60bebc046b26d3c3100a523b, type: 3}
-          m_Tooltip: 
-          m_TextWithWhitespace: "Freeform\u200B"
 --- !u!4 &516396694 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4017659904738443802, guid: 340082ce91277124eb7a182f51c73bbe, type: 3}
@@ -4333,8 +4185,8 @@ TilemapRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 850519975
-  m_SortingLayer: 5
+  m_SortingLayerID: 398012605
+  m_SortingLayer: -2
   m_SortingOrder: 12
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
@@ -41483,10 +41335,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7778633724465434626, guid: ffd9cdfff909c1d42968f168a11f6002, type: 3}
-      propertyPath: m_SortingOrder
-      value: 4
-      objectReference: {fileID: 0}
     - target: {fileID: 8409150081252945329, guid: ffd9cdfff909c1d42968f168a11f6002, type: 3}
       propertyPath: m_Name
       value: triangle_leftfacing (1)
@@ -41752,10 +41600,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 3267687284027440319, guid: 9ba73b55d269bce4ebf0b6932a1a2f59, type: 3}
-      propertyPath: m_SortingOrder
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 5663614903268417721, guid: 9ba73b55d269bce4ebf0b6932a1a2f59, type: 3}
       propertyPath: m_Name
       value: Beta Core
@@ -41958,6 +41802,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BouncePlatform
   bounceForce: 12
+  effect: {fileID: 0}
+  _boxOffset: {x: 0, y: 0}
+  _boxSize: {x: 0, y: 0}
+  _boxLayer:
+    serializedVersion: 2
+    m_Bits: 0
 --- !u!1001 &1083476886
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -42049,7 +41899,7 @@ MonoBehaviour:
   m_Intensity: 1
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: e39b579b9d36762815679aca00000000a3772a11cf8d6dbea9a123f9b50b914fa7e7b132d5d779d9
+  m_ApplyToSortingLayers: e39b579b9d36762815679aca00000000a3772a11cf8d6dbea9a123f9b50b914fa7e7b132d5d779d9a917994fd71af88a0fda9990bd30b9175b22df66d9862aabff2085c3d9fc193e0b99beb9
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -42127,6 +41977,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BouncePlatform
   bounceForce: 11
+  effect: {fileID: 0}
+  _boxOffset: {x: 0, y: 0}
+  _boxSize: {x: 0, y: 0}
+  _boxLayer:
+    serializedVersion: 2
+    m_Bits: 0
 --- !u!4 &1113492773 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6382900705335923917, guid: 70c22e87b5d753845a36ef57aa4b2c2b, type: 3}
@@ -42456,6 +42312,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BouncePlatform
   bounceForce: 10
+  effect: {fileID: 0}
+  _boxOffset: {x: 0, y: 0}
+  _boxSize: {x: 0, y: 0}
+  _boxLayer:
+    serializedVersion: 2
+    m_Bits: 0
 --- !u!1 &1252081870 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6318572913946038958, guid: 70c22e87b5d753845a36ef57aa4b2c2b, type: 3}
@@ -42479,6 +42341,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BouncePlatform
   bounceForce: 10
+  effect: {fileID: 0}
+  _boxOffset: {x: 0, y: 0}
+  _boxSize: {x: 0, y: 0}
+  _boxLayer:
+    serializedVersion: 2
+    m_Bits: 0
 --- !u!1 &1260713132
 GameObject:
   m_ObjectHideFlags: 0
@@ -43297,7 +43165,7 @@ MonoBehaviour:
   m_Intensity: 0.3
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 00000000e39b579b9d36762815679acaa3772a11cf8d6dbea9a123f9b50b914fa7e7b132d5d779d9
+  m_ApplyToSortingLayers: 00000000e39b579b9d36762815679acaa3772a11cf8d6dbea9a123f9b50b914fa7e7b132d5d779d9a917994fd71af88a0fda9990bd30b9175b22df66d9862aabff2085c3d9fc193e0b99beb9
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -43697,6 +43565,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BouncePlatform
   bounceForce: 10
+  effect: {fileID: 0}
+  _boxOffset: {x: 0, y: 0}
+  _boxSize: {x: 0, y: 0}
+  _boxLayer:
+    serializedVersion: 2
+    m_Bits: 0
 --- !u!4 &1702611908 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7468505182040672447, guid: ffa7a266691f9dd41820652fecc86f76, type: 3}
@@ -43815,6 +43689,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BouncePlatform
   bounceForce: 9
+  effect: {fileID: 0}
+  _boxOffset: {x: 0, y: 0}
+  _boxSize: {x: 0, y: 0}
+  _boxLayer:
+    serializedVersion: 2
+    m_Bits: 0
 --- !u!4 &1738398461 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6382900705335923917, guid: 70c22e87b5d753845a36ef57aa4b2c2b, type: 3}
@@ -44343,10 +44223,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1260713133}
     m_Modifications:
-    - target: {fileID: 358005264721273444, guid: 0828cde473fbc154bbe92b10d7aaeca9, type: 3}
-      propertyPath: m_SortingOrder
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 5503721466465760359, guid: 0828cde473fbc154bbe92b10d7aaeca9, type: 3}
       propertyPath: m_Name
       value: MushroomBlock (2)
@@ -44629,114 +44505,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: SmallGlowingBackgroundMushroom_0 (1)
       objectReference: {fileID: 0}
-    - target: {fileID: 2876173137617982437, guid: 0a4bd243d4e1b664eac4c184734f8482, type: 3}
-      propertyPath: m_LightType
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2876173137617982437, guid: 0a4bd243d4e1b664eac4c184734f8482, type: 3}
-      propertyPath: m_FalloffIntensity
-      value: 0.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 2876173137617982437, guid: 0a4bd243d4e1b664eac4c184734f8482, type: 3}
-      propertyPath: m_PointLightInnerAngle
-      value: 360
-      objectReference: {fileID: 0}
-    - target: {fileID: 2876173137617982437, guid: 0a4bd243d4e1b664eac4c184734f8482, type: 3}
-      propertyPath: m_PointLightOuterAngle
-      value: 360
-      objectReference: {fileID: 0}
-    - target: {fileID: 2876173137617982437, guid: 0a4bd243d4e1b664eac4c184734f8482, type: 3}
-      propertyPath: m_PointLightInnerRadius
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2876173137617982437, guid: 0a4bd243d4e1b664eac4c184734f8482, type: 3}
-      propertyPath: m_LocalBounds.m_Center.x
-      value: -0.0002501011
-      objectReference: {fileID: 0}
-    - target: {fileID: 2876173137617982437, guid: 0a4bd243d4e1b664eac4c184734f8482, type: 3}
-      propertyPath: m_LocalBounds.m_Center.y
-      value: 0.00060009956
-      objectReference: {fileID: 0}
-    - target: {fileID: 2876173137617982437, guid: 0a4bd243d4e1b664eac4c184734f8482, type: 3}
-      propertyPath: m_LocalBounds.m_Extent.x
-      value: 4.99955
-      objectReference: {fileID: 0}
-    - target: {fileID: 2876173137617982437, guid: 0a4bd243d4e1b664eac4c184734f8482, type: 3}
-      propertyPath: m_LocalBounds.m_Extent.y
-      value: 4.9997997
-      objectReference: {fileID: 0}
-    - target: {fileID: 2876173137617982437, guid: 0a4bd243d4e1b664eac4c184734f8482, type: 3}
-      propertyPath: 'managedReferences[7480764132277354501]'
-      value: Unity.RenderPipelines.Universal.2D.Runtime UnityEngine.Rendering.Universal.Light2DSource_BuiltIn
-      objectReference: {fileID: 0}
-    - target: {fileID: 2876173137617982437, guid: 0a4bd243d4e1b664eac4c184734f8482, type: 3}
-      propertyPath: 'managedReferences[7480764132277354502]'
-      value: Unity.RenderPipelines.Universal.2D.Runtime UnityEngine.Rendering.Universal.Light2DSource_BuiltIn
-      objectReference: {fileID: 0}
-    - target: {fileID: 2876173137617982437, guid: 0a4bd243d4e1b664eac4c184734f8482, type: 3}
-      propertyPath: managedReferences[7480764132277354501].m_HashCode
-      value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 2876173137617982437, guid: 0a4bd243d4e1b664eac4c184734f8482, type: 3}
-      propertyPath: managedReferences[7480764132277354502].m_HashCode
-      value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 2876173137617982437, guid: 0a4bd243d4e1b664eac4c184734f8482, type: 3}
-      propertyPath: managedReferences[7480764132277354501].m_SourceType
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 2876173137617982437, guid: 0a4bd243d4e1b664eac4c184734f8482, type: 3}
-      propertyPath: managedReferences[7480764132277354502].m_SourceType
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2876173137617982437, guid: 0a4bd243d4e1b664eac4c184734f8482, type: 3}
-      propertyPath: managedReferences[7480764132277354501].m_MenuPriority
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2876173137617982437, guid: 0a4bd243d4e1b664eac4c184734f8482, type: 3}
-      propertyPath: managedReferences[7480764132277354502].m_MenuPriority
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2876173137617982437, guid: 0a4bd243d4e1b664eac4c184734f8482, type: 3}
-      propertyPath: managedReferences[7480764132277354496].m_SelectedSource
-      value: 7480764132277354502
-      objectReference: {fileID: 0}
-    - target: {fileID: 2876173137617982437, guid: 0a4bd243d4e1b664eac4c184734f8482, type: 3}
-      propertyPath: managedReferences[7480764132277354501].m_MenuName.m_Text
-      value: Spot
-      objectReference: {fileID: 0}
-    - target: {fileID: 2876173137617982437, guid: 0a4bd243d4e1b664eac4c184734f8482, type: 3}
-      propertyPath: managedReferences[7480764132277354502].m_MenuName.m_Text
-      value: Freeform
-      objectReference: {fileID: 0}
-    - target: {fileID: 2876173137617982437, guid: 0a4bd243d4e1b664eac4c184734f8482, type: 3}
-      propertyPath: managedReferences[7480764132277354496].m_SelectedHashCode
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2876173137617982437, guid: 0a4bd243d4e1b664eac4c184734f8482, type: 3}
-      propertyPath: managedReferences[7480764132277354501].m_MenuName.m_Image
-      value: 
-      objectReference: {fileID: 2800000, guid: 6eaa9958d83ec43499e946a21edba283, type: 3}
-    - target: {fileID: 2876173137617982437, guid: 0a4bd243d4e1b664eac4c184734f8482, type: 3}
-      propertyPath: managedReferences[7480764132277354502].m_MenuName.m_Image
-      value: 
-      objectReference: {fileID: 2800000, guid: 68e5bb6e60bebc046b26d3c3100a523b, type: 3}
-    - target: {fileID: 2876173137617982437, guid: 0a4bd243d4e1b664eac4c184734f8482, type: 3}
-      propertyPath: managedReferences[7480764132277354501].m_MenuName.m_Tooltip
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 2876173137617982437, guid: 0a4bd243d4e1b664eac4c184734f8482, type: 3}
-      propertyPath: managedReferences[7480764132277354502].m_MenuName.m_Tooltip
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 2876173137617982437, guid: 0a4bd243d4e1b664eac4c184734f8482, type: 3}
-      propertyPath: managedReferences[7480764132277354501].m_MenuName.m_TextWithWhitespace
-      value: "Spot\u200B"
-      objectReference: {fileID: 0}
-    - target: {fileID: 2876173137617982437, guid: 0a4bd243d4e1b664eac4c184734f8482, type: 3}
-      propertyPath: managedReferences[7480764132277354502].m_MenuName.m_TextWithWhitespace
-      value: "Freeform\u200B"
-      objectReference: {fileID: 0}
     - target: {fileID: 3216783939376783969, guid: 0a4bd243d4e1b664eac4c184734f8482, type: 3}
       propertyPath: m_LocalPosition.x
       value: -99.41
@@ -44798,18 +44566,6 @@ PrefabInstance:
     - target: {fileID: 81965393020022570, guid: 4b1614a0ff5da4f46b0ed7b0140a15b9, type: 3}
       propertyPath: m_Name
       value: CaveBackgroundLarg_0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5509424166367195789, guid: 4b1614a0ff5da4f46b0ed7b0140a15b9, type: 3}
-      propertyPath: m_SortingLayer
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 5509424166367195789, guid: 4b1614a0ff5da4f46b0ed7b0140a15b9, type: 3}
-      propertyPath: m_SortingOrder
-      value: -1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5509424166367195789, guid: 4b1614a0ff5da4f46b0ed7b0140a15b9, type: 3}
-      propertyPath: m_SortingLayerID
-      value: 678835869
       objectReference: {fileID: 0}
     - target: {fileID: 9204408662449607184, guid: 4b1614a0ff5da4f46b0ed7b0140a15b9, type: 3}
       propertyPath: m_LocalPosition.x

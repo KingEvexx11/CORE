@@ -56,7 +56,7 @@ MonoBehaviour:
   m_Intensity: 3.49
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 00000000
+  m_ApplyToSortingLayers: 00000000a917994fd71af88a0fda9990bd30b9175b22df66d9862aabff2085c3d9fc193e0b99beb9
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -188,9 +188,9 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 287995811
-  m_SortingLayer: 0
-  m_SortingOrder: 3
+  m_SortingLayerID: 1725899355
+  m_SortingLayer: -4
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -206071503, guid: 5f215599bc21080459489e989b385ab9, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}

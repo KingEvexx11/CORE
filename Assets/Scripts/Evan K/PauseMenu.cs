@@ -29,6 +29,7 @@ public class PauseMenu : MonoBehaviour
     {
         _isPaused = !_isPaused;
         _pauseMenu.SetActive(_isPaused);
+        Debug.Log("is Paused " + _isPaused);
 
         Time.timeScale = _isPaused ? 0 : 1;
     }
@@ -41,12 +42,14 @@ public class PauseMenu : MonoBehaviour
 
     public void LoadLevel(string sceneName)
     {
+        Debug.Log("Loading Scene " + sceneName);
         SceneManager.LoadScene(sceneName);
     }
 
     public void ResetLevel()
     {
         Time.timeScale = 1f;
+        Debug.Log("Reseting Level");
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 }

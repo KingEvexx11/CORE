@@ -86,7 +86,7 @@ public class PlayerScript : MonoBehaviour
         anim.SetFloat("Speed", Mathf.Abs(_movement) / 10);
 
 
-        if (IsGrounded() == true)
+        if (IsGrounded() == true && hit.collider != null && !IsLayerExcluded(hit.collider))
         {
 
             // Rotates the player on the Z-axis to match with the floor (Z = Z axis value of the floor)
@@ -112,6 +112,32 @@ public class PlayerScript : MonoBehaviour
         }
 
     }
+
+
+    private bool IsLayerExcluded(Collider2D col)
+    {
+        int myLayerMask = 1 << gameObject.layer;
+
+
+
+        if ((col.excludeLayers & myLayerMask) != 0)
+            return true;
+
+        if (col.attachedRigidbody != null && (col.attachedRigidbody.excludeLayers & myLayerMask) != 0)
+            return true;
+
+
+        return false;
+
+    }
+
+
+
+
+
+
+
+
 
 
     public void Move(InputAction.CallbackContext ctx)

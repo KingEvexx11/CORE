@@ -48,6 +48,12 @@ public class PickUpScript : MonoBehaviour
 
 
 
+    private Rigidbody2D pendingRestoreRb;
+    private LayerMask pendingOgExcludeLayers;
+    private ContactFilter2D playerContactFilter;
+
+
+
 
     private void Awake()
     {
@@ -63,6 +69,9 @@ public class PickUpScript : MonoBehaviour
         lineRenderer.useWorldSpace = true;
         lineRenderer.enabled = false;
 
+        playerContactFilter = new ContactFilter2D();
+        playerContactFilter.SetLayerMask(LayerMask.GetMask("Player"));
+        playerContactFilter.useTriggers = false;
 
 
     }
@@ -99,6 +108,9 @@ public class PickUpScript : MonoBehaviour
         {
             MoveGrabbedObject();
         }
+
+
+        CheckPendingLayerRestore();
     }
 
 
@@ -122,13 +134,39 @@ public class PickUpScript : MonoBehaviour
     }
 
     //Restores the excluded layer when the grabbed object is release so that the anchor object (Player) can interacted with the released object
-    public void RestoreLayers()
+    //public void RestoreLayers()
+    //{
+    //    if (grabbedRb == null) return;
+    //    grabbedRb.excludeLayers = originalExlcudeLayers;
+    //}
+
+    private void CheckPendingLayerRestore()
     {
-        if (grabbedRb == null) return;
-        grabbedRb.excludeLayers = originalExlcudeLayers;
+        if (pendingRestoreRb == null) return;
+
+        List<Collider2D> attachedColliders = new List<Collider2D>();
+        pendingRestoreRb.GetAttachedColliders(attachedColliders);
+
+
+        bool stillOverlappingPlayer = false;
+        List<Collider2D> overlapResults = new List<Collider2D>();
+
+        foreach (Collider2D col in attachedColliders)
+        {
+            if (col.Overlap(playerContactFilter, overlapResults) > 0)
+            {
+                stillOverlappingPlayer = true;
+                break;
+            }
+        }
+        if (!stillOverlappingPlayer)
+        {
+            pendingRestoreRb.excludeLayers = pendingOgExcludeLayers;
+            pendingRestoreRb = null;
+        }
+
+
     }
-
-
 
 
 
@@ -150,7 +188,29 @@ public class PickUpScript : MonoBehaviour
         // "Is the object grabbable?"
         if(hitCollider != null && hitCollider.attachedRigidbody != null)
         {
-            grabbedRb = hitCollider.attachedRigidbody;
+            if(pendingRestoreRb != null && hitCollider.attachedRigidbody != null)
+            {
+                grabbedRb = pendingRestoreRb;
+                originalExlcudeLayers = pendingOgExcludeLayers;
+                pendingRestoreRb = null;
+            }
+            else
+            {
+                if(pendingRestoreRb != null)
+                {
+                    pendingRestoreRb.excludeLayers = pendingOgExcludeLayers;
+                    pendingRestoreRb = null;
+                }
+
+                grabbedRb = hitCollider.attachedRigidbody;
+                ExcludeLayer("Player");
+
+            }
+
+           
+
+
+
 
             graboffset = grabbedRb.position - MouseWorldPos;
 
@@ -160,22 +220,22 @@ public class PickUpScript : MonoBehaviour
 
             grabbedRb.linearDamping = heldLinearDamping;
 
-            //Does not change the mass on a specified layer
-            //Precondition: LayerMask.NameToLayer() != null
+            ////Does not change the mass on a specified layer
+            ////Precondition: LayerMask.NameToLayer() != null
             if(grabbedRb.gameObject.layer != LayerMask.NameToLayer("Interactable Hinge"))
             {
                 grabbedRb.mass = heldMass;
             }
-            
+
             grabbedRb.gravityScale = 0f;
             grabbedRb.linearVelocity = Vector2.zero;
-            ExcludeLayer("Player");
+            
         }
 
 
 
 
-        if (anchorPoint != null)
+        if (anchorPoint != null && grabbedRb != null)
         {
             lineRenderer.enabled = true;
             updateVisualLine();
@@ -260,7 +320,11 @@ public class PickUpScript : MonoBehaviour
             grabbedRb.linearDamping = originalLinearDamping;
             grabbedRb.gravityScale = originalGravityScale;
             grabbedRb.mass = originalMass;
-            RestoreLayers();
+
+            pendingRestoreRb = grabbedRb;
+            pendingOgExcludeLayers = originalExlcudeLayers;
+
+
             grabbedRb = null;
         }
 

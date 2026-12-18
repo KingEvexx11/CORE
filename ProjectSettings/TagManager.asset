@@ -1,5 +1,9 @@
 <<<<<<< HEAD
 version https://git-lfs.github.com/spec/v1
+<<<<<<< HEAD
+oid sha256:4454ae1e4feb46dd9e7380c0c0164dfc46f6ae2f803b419b17028514e3b01686
+size 510
+=======
 oid sha256:996628fdc904025b83606bbfbda4fe08c0bbe916475146110e77cdc2f22c2013
 size 443
 =======
@@ -51,3 +55,4 @@ TagManager:
   - Default
   m_MigratedRenderPipelines: []
 >>>>>>> Evan-Branch
+>>>>>>> f07e15eded32fdaf70cc54aa6ce67f7fcdfd5aa2

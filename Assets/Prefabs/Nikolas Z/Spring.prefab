@@ -211,7 +211,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: -0.45161974}
+  m_Offset: {x: 0, y: -0.18420601}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -221,7 +221,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 0.09676051}
+  m_Size: {x: 1, y: 0.631588}
   m_EdgeRadius: 0
 --- !u!1 &5406635481465559394
 GameObject:
@@ -270,13 +270,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 11fec2862dc337145914add3a7635900, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BouncePlatform
-  bounceForce: 7.5
+  bounceForce: 13
   effect: {fileID: 9080929583438191706}
   _boxOffset: {x: 0, y: -0.46}
-  _boxSize: {x: 1.01, y: 0.1}
+  _boxSize: {x: 0.96, y: 0.4}
   _boxLayer:
     serializedVersion: 2
-    m_Bits: 136
+    m_Bits: 8
 --- !u!198 &9080929583438191706
 ParticleSystem:
   m_ObjectHideFlags: 0

@@ -44,5 +44,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Griffin K/mushroom.unity
     guid: cb1b32d21957dbc4b87684f01d3c26e0
+  - enabled: 1
+    path: Assets/Scenes/Griffin K/city.unity
+    guid: d95b72909c8e25741b0adb3dca8f0f4c
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

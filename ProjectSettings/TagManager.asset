@@ -3,20 +3,21 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 3
-  tags: []
+  tags:
+  - Core
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Background
   - Water
   - UI
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - Core
+  - Interactable
+  - Interactable Hinge
+  - Player
+  - Interactable Walkable
+  - Locked Walkable
   - 
   - 
   - 
@@ -38,8 +39,41 @@ TagManager:
   - 
   - 
   m_SortingLayers:
+  - name: BehindAll
+    uniqueID: 2261608051
+    locked: 0
+  - name: Background
+    uniqueID: 2601444925
+    locked: 0
+  - name: TileBackground
+    uniqueID: 1710149041
+    locked: 0
+  - name: BackgroundObjects
+    uniqueID: 2708606895
+    locked: 0
+  - name: Objects
+    uniqueID: 4128614003
+    locked: 0
+  - name: Player
+    uniqueID: 806546287
+    locked: 0
+  - name: VisibleZone
+    uniqueID: 3016285945
+    locked: 0
+  - name: ForegroundObjects
+    uniqueID: 2431464755
+    locked: 0
+  - name: Tilemap
+    uniqueID: 2271070791
+    locked: 0
+  - name: TileForeground
+    uniqueID: 3483813359
+    locked: 0
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: Superground
+    uniqueID: 422995547
     locked: 0
   m_RenderingLayers:
   - Default

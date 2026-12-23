@@ -7,9 +7,7 @@ public class PauseMenu : MonoBehaviour
     private bool _isPaused;
 
     [SerializeField] private GameObject _pauseMenu;
-
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    public void Pause(InputAction.CallbackContext ctx)
+    public void Pause()
     {
         _isPaused = true;
         _pauseMenu.SetActive(true);
@@ -17,7 +15,17 @@ public class PauseMenu : MonoBehaviour
         Time.timeScale = 0;
     }
 
-    public void Resume(InputAction.CallbackContext ctx)
+    public void TriggerPause(InputAction.CallbackContext ctx)
+    {
+        Pause();
+    }
+
+    public void TriggerResume(InputAction.CallbackContext ctx)
+    {
+        Resume();
+    }
+
+    public void Resume()
     {
         _isPaused = false;
         _pauseMenu.SetActive(false);
@@ -29,7 +37,7 @@ public class PauseMenu : MonoBehaviour
     {
         _isPaused = !_isPaused;
         _pauseMenu.SetActive(_isPaused);
-        Debug.Log("is Paused " + _isPaused);
+        Debug.Log("is Paused = " + _isPaused);
 
         Time.timeScale = _isPaused ? 0 : 1;
     }
@@ -42,6 +50,7 @@ public class PauseMenu : MonoBehaviour
 
     public void LoadLevel(string sceneName)
     {
+        
         Debug.Log("Loading Scene " + sceneName);
         SceneManager.LoadScene(sceneName);
     }
@@ -52,4 +61,5 @@ public class PauseMenu : MonoBehaviour
         Debug.Log("Reseting Level");
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
+
 }

@@ -176,6 +176,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BouncePlatform
   bounceForce: 7.5
+  effect: {fileID: 0}
+  _boxOffset: {x: 0, y: 0}
+  _boxSize: {x: 0, y: 0}
+  _boxLayer:
+    serializedVersion: 2
+    m_Bits: 0
 --- !u!1 &5656449676825955010
 GameObject:
   m_ObjectHideFlags: 0
@@ -188,7 +194,7 @@ GameObject:
   - component: {fileID: 3024151713802435984}
   - component: {fileID: 878464517855809287}
   m_Layer: 7
-  m_Name: Glow Mushroom
+  m_Name: Glow Mushroom_LOCAL_186
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -263,7 +269,7 @@ MonoBehaviour:
   m_Intensity: 1
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: e39b579b9d36762815679aca00000000a3772a11cf8d6dbea9a123f9b50b914fa7e7b132d5d779d9
+  m_ApplyToSortingLayers: 7366cd863de60e9bb1cdee65af0f72a173a615f66feb1230f9dec8b33335ed9047ca5d87efc5a6cf000000005b663619
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -401,7 +407,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 287995811
-  m_SortingLayer: 1
+  m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 666857110961354827, guid: 70ff1af73ca0ab64b976e48d9329caba, type: 3}

@@ -78,8 +78,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: -1423276327
-  m_SortingLayer: -6
+  m_SortingLayerID: -1586360401
+  m_SortingLayer: -7
   m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 3525928260331496908, guid: d37d1fb0ff79e484291581ee49762bbb, type: 3}
@@ -117,7 +117,7 @@ MonoBehaviour:
   m_Intensity: 1
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 00000000e39b579b9d36762815679acaa3772a11cf8d6dbea9a123f9b50b914fa7e7b132d5d779d9a917994fd71af88a0fda9990bd30b9175b22df66d9862aabff2085c3d9fc193e0b99beb9
+  m_ApplyToSortingLayers: 7366cd863de60e9bb1cdee65af0f72a173a615f66feb1230f9dec8b33335ed9047ca5d87efc5a6cf000000005b663619
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
